@@ -1,6 +1,5 @@
 import { TrendingUpIcon, UsersIcon, HeartIcon, MessageCircleIcon, RepeatIcon, EyeIcon } from "lucide-react";
 import { dummyPostsData, PLATFORMS } from "../assets/assets";
-import { useTheme } from "../context/ThemeContext";
 
 const metricCards = [
     { label: "Total Impressions", value: "124.3K", change: "+18%", icon: EyeIcon, color: "text-blue-400 bg-blue-500/10" },
@@ -27,8 +26,7 @@ const topPosts = dummyPostsData
     }));
 
 export default function Analytics() {
-    const { theme } = useTheme();
-    const dark = theme === "dark";
+    
 
     // Unified dark tokens
     const card = "bg-[#0b1528] border-[#1e3a5f]";

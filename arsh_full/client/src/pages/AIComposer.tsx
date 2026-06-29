@@ -2,7 +2,6 @@ import { useState } from "react";
 import { Wand2Icon, SendIcon, CopyIcon, CalendarIcon, ImageIcon, CheckIcon, LoaderIcon } from "lucide-react";
 import toast from "react-hot-toast";
 import { PLATFORMS } from "../assets/assets";
-import { useTheme } from "../context/ThemeContext";
 import { useAuth } from "../context/AuthContext";
 import { API_URL } from "../context/AuthContext";
 
@@ -17,9 +16,8 @@ interface Generation {
 }
 
 export default function AIComposer() {
-    const { theme } = useTheme();
     const { token } = useAuth();
-    const dark = theme === "dark";
+   
 
     const [prompt, setPrompt] = useState("");
     const [tone, setTone] = useState("Professional");
